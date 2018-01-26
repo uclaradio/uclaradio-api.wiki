@@ -45,12 +45,9 @@ Our model definitions based on [Sequelize](http://docs.sequelizejs.com/manual/tu
 * End Time
   * Type: Time
 
-# Social Links
+# Show Social Links
 * ID
   * Type: Integer
-* User ID
-  * Type: Integer
-  * Default: null
 * Show ID
   * Type: Integer
   * Default: null
